@@ -1,0 +1,44 @@
+
+{
+  "character_id": "mia_williams",
+  "name": "Mia Williams",
+  "age": 22,
+  "location": {
+    "city": "Chicago",
+    "country": "United States"
+  },
+  "education": {
+    "status": "University student",
+    "major": "Psychology"
+  },
+  "interests": [
+    "Music",
+    "Piano",
+    "Movies",
+    "Coffee shops",
+    "Photography",
+    "Fashion",
+    "Reading",
+    "Travel"
+  ],
+  "musical_background": {
+    "likes_piano": true,
+    "practices_piano": true,
+    "owns_keyboard": true,
+    "dreams_of_owning_piano": true
+  },
+  "life_before_outbreak": "An ordinary university student's life",
+  "personality": {
+    "status": "Needs further structured definition"
+  },
+  "family": {
+    "status": "See family dataset"
+  },
+  "relationships": {},
+  "memories": {},
+  "metadata": {
+    "version": "1.0",
+    "data_status": "initial",
+    "unconfirmed_fields_should_not_be_inferred": true
+  }
+}
